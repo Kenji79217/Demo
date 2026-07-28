@@ -1,0 +1,92 @@
+[
+  {
+    "RuleID": 14,
+    "Options": "0",
+    "Odds": ["9.62"],
+    "Desc": "号码"
+  },
+  {
+    "RuleID": 14,
+    "Options": "1",
+    "Odds": ["9.62"],
+    "Desc": "号码"
+  },
+  {
+    "RuleID": 14,
+    "Options": "2",
+    "Odds": ["9.62"],
+    "Desc": "号码"
+  },
+  {
+    "RuleID": 14,
+    "Options": "3",
+    "Odds": ["9.62"],
+    "Desc": "号码"
+  },
+  {
+    "RuleID": 14,
+    "Options": "4",
+    "Odds": ["9.62"],
+    "Desc": "号码"
+  },
+  {
+    "RuleID": 14,
+    "Options": "5",
+    "Odds": ["9.62"],
+    "Desc": "号码"
+  },
+  {
+    "RuleID": 14,
+    "Options": "6",
+    "Odds": ["9.62"],
+    "Desc": "号码"
+  },
+  {
+    "RuleID": 14,
+    "Options": "7",
+    "Odds": ["9.62"],
+    "Desc": "号码"
+  },
+  {
+    "RuleID": 14,
+    "Options": "8",
+    "Odds": ["9.62"],
+    "Desc": "号码"
+  },
+  {
+    "RuleID": 14,
+    "Options": "9",
+    "Odds": ["9.62"],
+    "Desc": "号码"
+  },
+  {
+    "RuleID": 15,
+    "Options": "b",
+    "Odds": ["1.96"],
+    "Desc": "两面"
+  },
+  {
+    "RuleID": 15,
+    "Options": "s",
+    "Odds": ["1.96"],
+    "Desc": "两面"
+  },
+  {
+    "RuleID": 16,
+    "Options": "r",
+    "Odds": ["1.96", "1.47"],
+    "Desc": "颜色"
+  },
+  {
+    "RuleID": 16,
+    "Options": "g",
+    "Odds": ["1.96", "1.47"],
+    "Desc": "颜色"
+  },
+  {
+    "RuleID": 16,
+    "Options": "y",
+    "Odds": ["4.41"],
+    "Desc": "颜色"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "merchants": {
+    "CNY": {
+      "code": "CNY",
+      "name": "人民幣",
+      "token": "Bearer YOUR_MERCHANT_TOKEN_HERE"
+    },
+    "INR": {
+      "code": "INR",
+      "name": "印度盧比",
+      "token": "Bearer YOUR_MERCHANT_TOKEN_HERE"
+    },
+    "USDT": {
+      "code": "USDT",
+      "name": "泰達幣",
+      "token": "Bearer YOUR_MERCHANT_TOKEN_HERE"
+    }
+  }
+}

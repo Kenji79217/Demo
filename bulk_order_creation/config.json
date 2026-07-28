@@ -1,0 +1,14 @@
+{
+    "_comment": [
+        "BASE_URL：壓測打哪個環境",
+        "MERCHANT_TOKEN：商戶端 API 的 Bearer token",
+        "PLAYER_COUNT：預先準備多少個玩家帳號",
+        "VUs：模擬同時多少人下注",
+        "DURATION：壓測持續多久 (例如 1m 表示 1 分鐘/ 5m 表示 5 分鐘/ 1h 表示 1 小時/30s 表示 30 秒)"
+    ],
+    "BASE_URL": "https://www.example.com",
+    "MERCHANT_TOKEN": "Bearer YOUR_MERCHANT_TOKEN_HERE",
+    "PLAYER_COUNT": 100,
+    "VUs": 80,
+    "DURATION": "30s"
+}

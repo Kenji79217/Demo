@@ -1,0 +1,14 @@
+{
+  "name": "betting-stress-test",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Betting stress test scripts",
+  "main": "betting_menu.js",
+  "scripts": {
+    "start": "node betting_menu.js",
+    "test": "k6 run betting_stress_test.js"
+  },
+  "keywords": ["stress-test", "k6", "betting"],
+  "author": "",
+  "license": "ISC"
+}

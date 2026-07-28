@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>投注計算機</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 400px;
+      margin: 50px auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 12px;
+      font-size: 16px;
+    }
+    label {
+      font-weight: bold;
+    }
+    .result {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h2>投注計算機</h2>
+  <label for="amount">投注金額：</label>
+  <input type="number" id="amount" placeholder="例如：5000" />
+
+  <label for="odds">賠率：</label>
+  <input type="number" step="0.01" id="odds" placeholder="例如：1.98" />
+
+  <button onclick="calculate()">計算</button>
+
+  <div class="result" id="result"></div>
+
+  <script>
+    function calculate() {
+      const amount = parseFloat(document.getElementById("amount").value);
+      const odds = parseFloat(document.getElementById("odds").value);
+
+      if (isNaN(amount) || isNaN(odds)) {
+        document.getElementById("result").innerHTML = "請輸入有效的數字";
+        return;
+      }
+
+      const winAmount = amount * (odds - 1); // 可贏額
+      const totalPayout = amount + winAmount; // 實際派彩
+
+      document.getElementById("result").innerHTML =
+        `可贏額：${winAmount.toFixed(2)} 元<br>` +
+        `實際派彩：${totalPayout.toFixed(2)} 元`;
+    }
+  </script>
+</body>
+</html>

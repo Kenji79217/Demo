@@ -1,0 +1,308 @@
+[
+  {
+    "RuleID": 138,
+    "Options": "b",
+    "Odds": ["1.98"],
+    "Desc": "两面"
+  },
+  {
+    "RuleID": 138,
+    "Options": "s",
+    "Odds": ["1.98"],
+    "Desc": "两面"
+  },
+  {
+    "RuleID": 138,
+    "Options": "o",
+    "Odds": ["1.98"],
+    "Desc": "两面"
+  },
+  {
+    "RuleID": 138,
+    "Options": "e",
+    "Odds": ["1.98"],
+    "Desc": "两面"
+  },
+  {
+    "RuleID": 138,
+    "Options": "bo",
+    "Odds": ["3.6"],
+    "Desc": "两面"
+  },
+  {
+    "RuleID": 138,
+    "Options": "se",
+    "Odds": ["3.6"],
+    "Desc": "两面"
+  },
+  {
+    "RuleID": 138,
+    "Options": "be",
+    "Odds": ["3.6"],
+    "Desc": "两面"
+  },
+  {
+    "RuleID": 138,
+    "Options": "se",
+    "Odds": ["3.6"],
+    "Desc": "两面"
+  },
+  {
+    "RuleID": 138,
+    "Options": "egb",
+    "Odds": ["10"],
+    "Desc": "两面"
+  },
+  {
+    "RuleID": 138,
+    "Options": "egs",
+    "Odds": ["10"],
+    "Desc": "两面"
+  },
+  {
+    "RuleID": 139,
+    "Options": "g",
+    "Odds": ["3"],
+    "Desc": "色波"
+  },
+  {
+    "RuleID": 139,
+    "Options": "b",
+    "Odds": ["3"],
+    "Desc": "色波"
+  },
+  {
+    "RuleID": 139,
+    "Options": "r",
+    "Odds": ["3"],
+    "Desc": "色波"
+  },
+  {
+    "RuleID": 140,
+    "Options": "t",
+    "Odds": ["88"],
+    "Desc": "特殊"
+  },
+  {
+    "RuleID": 141,
+    "Options": "0",
+    "Odds": ["999"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "1",
+    "Odds": ["313"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "2",
+    "Odds": ["146"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "3",
+    "Odds": ["98"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "4",
+    "Odds": ["46"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "5",
+    "Odds": ["37"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "6",
+    "Odds": ["11"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "7",
+    "Odds": ["17"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "8",
+    "Odds": ["14"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "9",
+    "Odds": ["11"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "10",
+    "Odds": ["11"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "11",
+    "Odds": ["11"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "12",
+    "Odds": ["11"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "13",
+    "Odds": ["11"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "14",
+    "Odds": ["11"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "15",
+    "Odds": ["11"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "16",
+    "Odds": ["11"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "17",
+    "Odds": ["11"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "18",
+    "Odds": ["11"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "19",
+    "Odds": ["14"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "20",
+    "Odds": ["17"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "21",
+    "Odds": ["11"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "22",
+    "Odds": ["37"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "23",
+    "Odds": ["46"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "24",
+    "Odds": ["98"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "25",
+    "Odds": ["146"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "26",
+    "Odds": ["313"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 141,
+    "Options": "27",
+    "Odds": ["999"],
+    "Desc": "特码-号码"
+  },
+  {
+    "RuleID": 142,
+    "Options": "1,4,17",
+    "Odds": ["3.5"],
+    "Desc": "特码-包三"
+  },
+  {
+    "RuleID": 142,
+    "Options": "0,2,27",
+    "Odds": ["3.5"],
+    "Desc": "特码-包三"
+  },
+  {
+    "RuleID": 142,
+    "Options": "2,6,26",
+    "Odds": ["3.5"],
+    "Desc": "特码-包三"
+  },
+  {
+    "RuleID": 142,
+    "Options": "3,8,25",
+    "Odds": ["3.5"],
+    "Desc": "特码-包三"
+  },
+  {
+    "RuleID": 142,
+    "Options": "4,10,24",
+    "Odds": ["3.5"],
+    "Desc": "特码-包三"
+  },
+  {
+    "RuleID": 142,
+    "Options": "5,13,23",
+    "Odds": ["3.5"],
+    "Desc": "特码-包三"
+  },
+  {
+    "RuleID": 142,
+    "Options": "6,16,22",
+    "Odds": ["3.5"],
+    "Desc": "特码-包三"
+  },
+  {
+    "RuleID": 142,
+    "Options": "7,18,21",
+    "Odds": ["3.5"],
+    "Desc": "特码-包三"
+  },
+  {
+    "RuleID": 142,
+    "Options": "8,20,22",
+    "Odds": ["3.5"],
+    "Desc": "特码-包三"
+  }
+]

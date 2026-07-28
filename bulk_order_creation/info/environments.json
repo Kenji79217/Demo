@@ -1,0 +1,8 @@
+{
+  "environments": {
+    "qat": {
+      "name": "QAT 環境（測試）",
+      "url": "https://your-app.example.com"
+    }
+  }
+}

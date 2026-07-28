@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>work</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Mermaid.js -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        /* 使用 Inter 字體 */
+        body {
+            font-family: "Inter", sans-serif;
+        }
+        /* 確保 SVG 正常顯示 */
+        .mermaid svg {
+            display: block;
+            margin: auto;
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <div class="bg-white p-6 sm:p-8 md:p-12 rounded-lg shadow-xl w-full max-w-4xl">
+        <h1 class="text-2xl md:text-3xl font-bold text-center text-gray-800 mb-8">彩票管理_重派</h1>
+        
+        <!-- Mermaid 流程圖容器 -->
+        <div class="mermaid text-base md:text-lg">
+flowchart TD
+    A[登入 CMS 後台 → 彩票管理 → 彩票列表] --> B[選擇遊戲（例：三分快3）]
+    B --> C{確認期數狀態}
+    C -- 已開盤 --> D[不顯示 修改獎號、重派 icon]
+    C -- 已開獎 --> E[顯示 修改獎號、重派 icon]
+    E --> F[點擊 重派]
+    F --> G[進入 ”重派“ dialog]
+    G -- 取消 --> I[關閉 dialog, 並保留原本獎號]
+    G -- 確定 --> J[關閉 dialog, 並顯示成功的popup]
+    J -- CheckPoint -->K[更新注單結果<br>派彩金額<br>報表]
+    K --> L[驗證前台注單收據與後台同步]
+        </div>
+    </div>
+
+    <script>
+        // 初始化 Mermaid
+        mermaid.initialize({ startOnLoad: true, theme: 'default' });
+    </script>
+
+</body>
+</html>
